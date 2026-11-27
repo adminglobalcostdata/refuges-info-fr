@@ -1,0 +1,101 @@
+id,name,lat,lon,elevation_m,refuge_type,gardien,capacity
+ri5907,Abri de Larrainxarra,42.95416,-1.01218,1315,cabane non gardée,False,
+ri3752,Cal Pelo,42.96739,-1.00914,1420,cabane non gardée,False,8
+ri3744,El Cubo,42.99622,-1.10341,800,cabane non gardée,False,11
+ri3757,Casa forestal de Irabia,42.98873,-1.13761,840,cabane non gardée,False,4
+ri4085,Refuge d'Azpegi,43.03234,-1.2273,984,cabane non gardée,False,15
+ri5708,Abri d'Azabaratza,43.3498,-1.88238,5,cabane non gardée,False,8
+ri5906,Abri Tharta,43.00458,-1.02047,1440,cabane non gardée,False,
+ri7916,Cabane de Akerregi,43.35372,-1.87914,30,cabane non gardée,False,4
+ri3756,Cabane d'Ugatzé,43.05297,-1.01494,1200,cabane non gardée,False,
+ri4835,Arrano Xola,43.31828,-1.63296,570,cabane non gardée,False,4
+ri10294,Cabane d'Orgambidé,43.0496,-1.2117,988,cabane non gardée,False,4
+ri3745,Cabane Egurgio,43.01063,-1.14364,840,cabane non gardée,False,15
+ri4834,Cabane basse d'Ihizelai,43.32671,-1.62638,331,cabane non gardée,False,
+ri4839,Cabane de Gainekoborda,43.29887,-1.44696,450,cabane non gardée,False,5
+ri4083,Venta espagnole ou cabane de Kondendiagako,43.29404,-1.62779,322,cabane non gardée,False,4
+ri9753,Abri de Babatzeko Bizbarra,43.27255,-1.0691,258,cabane non gardée,False,
+ri3750,Chalet forestier de la Soule,43.02958,-1.07737,1000,cabane non gardée,False,16
+ri7607,Cabane du Sagasti,43.2995,-1.6758,291,cabane non gardée,False,
+ri10487,Abri de Château Pignon,43.07778,-1.25966,1168,cabane non gardée,False,
+ri4850,Refugio Pablo,43.09439,-1.48317,892,cabane non gardée,False,
+ri3758,Ancienne cabane Mulucheneko Etchola,43.05885,-1.08308,1080,cabane non gardée,False,
+ri4084,Cabane d'Usategieta,43.25578,-1.61497,463,cabane non gardée,False,6
+ri10488,Abri de Leitzarateka,43.05518,-1.26698,1288,cabane non gardée,False,
+ri10490,Cabane d'Izandorre,43.03733,-1.28863,1318,cabane non gardée,False,2
+ri6190,Moulin d'Utziat,43.2199,-1.121,174,cabane non gardée,False,4
+ri3751,Refuge Aterbea,43.04149,-1.07472,1000,cabane non gardée,False,10
+ri6113,Cayolar Zingolatze,43.05,-1.0488,1230,cabane non gardée,False,12
+ri9488,Cabane du lac de Campbon,47.40782,-1.96706,,cabane non gardée,False,
+ri10291,Cabane Vauban de Champeaux,48.7439,-1.56928,68,cabane non gardée,False,
+ri10292,Cabane de Sol Roc,48.73364,-1.55212,70,cabane non gardée,False,
+ri10293,Cabane Vauban de Bingard,48.73125,-1.53185,,cabane non gardée,False,
+ri7876,Abri de Cuves,48.71851,-1.10872,40,cabane non gardée,False,
+ri9470,"Abri ancien corps de garde, Anse du Guesclin",48.69014,-1.90568,25,cabane non gardée,False,
+ri3753,Cayolar d'Olhadubi,42.98857,-0.90483,850,cabane non gardée,False,6
+ri4800,Cabane d'Arrégatiou,42.84237,-0.39944,1670,cabane non gardée,False,8
+ri6104,Cabane du Pâtre,42.9797,-0.3714,1362,cabane non gardée,False,4
+ri9519,Cabane de Sauquet,42.86283,-0.52853,1461,cabane non gardée,False,4
+ri6681,Refuge de la Trapa,42.6974,-0.49992,1750,cabane non gardée,False,2
+ri4803,Cabane du Cayan,42.8467,-0.16726,1621,cabane non gardée,False,4
+ri9531,Cabane de Cujalate,42.94492,-0.48937,1338,cabane non gardée,False,6
+ri3743,Refuge Russell,42.8255,-0.08629,1980,cabane non gardée,False,10
+ri3869,Cabane du col long d'Ayous d'en bas,42.85536,-0.46808,1700,cabane non gardée,False,4
+ri10962,Cabane d'Artigue,42.87404,-0.33493,1695,cabane non gardée,False,2
+ri3917,Cabane de l'Abedat,42.96071,-0.13672,1520,cabane non gardée,False,6
+ri7948,Cayolar d'Arpia,42.9808,-0.9157,1250,cabane non gardée,False,8
+ri6115,Cayolar de Pixta Pekoa,42.9767,-0.9305,1175,cabane non gardée,False,8
+ri3524,Cabane de Bious-Oumette,42.87227,-0.45175,1300,cabane non gardée,False,6
+ri10768,Cabane des Soldats,42.71037,-0.04512,1954,cabane non gardée,False,4
+ri11327,Cabane de SABAS,42.95307,-0.596,1133,cabane non gardée,False,4
+ri6106,Cabane de Peyranère,42.8043,-0.5463,1405,cabane non gardée,False,4
+ri6141,Cabane de Balour,42.9553,-0.3969,1260,cabane non gardée,False,
+ri10208,Cabane forestal de Castillo d'Acher,42.83063,-0.65927,1710,cabane non gardée,False,4
+ri8278,Cabane de Bachimaña,42.78912,-0.22112,2280,cabane non gardée,False,3
+ri8374,Abri Michaud,42.83748,-0.29678,2698,cabane non gardée,False,4
+ri6109,Cabane du Plaa de Prat,42.8607,-0.2286,1668,cabane non gardée,False,1
+ri6121,Cabane d'Ichéus,42.9785,-0.6919,1550,cabane non gardée,False,6
+ri6165,Cabane de l'Artigue de Sesques,42.92722,-0.47935,1410,cabane non gardée,False,2
+ri8103,Toue de Doumblas,42.86873,-0.26649,1563,cabane non gardée,False,
+ri6697,Refugio de Bramatuero,42.78782,-0.19682,2519,cabane non gardée,False,6
+ri8106,Toue Labassa,42.8568,-0.26156,1700,cabane non gardée,False,2
+ri8104,Toue de Larribet,42.86567,-0.28464,1800,cabane non gardée,False,4
+ri8267,Refuge Alphonse XIII,42.8135,-0.27587,2140,cabane non gardée,False,
+ri4779,Cabane de Marioulète (dite cabane du Pic de Bazès),42.99134,-0.22058,1509,cabane non gardée,False,
+ri9033,Cabane de feas,42.97915,-0.77459,1520,cabane non gardée,False,2
+ri4786,Cabane de Cézy (dite cabane des spéléologues),42.91345,-0.39312,1630,cabane non gardée,False,6
+ri4802,Cabane d'Arrious,42.84158,-0.36559,1695,cabane non gardée,False,
+ri6140,Cayolar de Laga de Haut,42.9591,-0.4032,1450,cabane non gardée,False,2
+ri5063,Cabane de Cayalatte,42.88353,-0.60084,1540,cabane non gardée,False,3
+ri5262,Fuente del Paco,42.68083,-0.50579,1250,cabane non gardée,False,
+ri4783,Cabane de la Coste de Goua,42.9421,-0.32158,1664,cabane non gardée,False,
+ri6415,Cabane du Lutour,42.84791,-0.0958,1405,cabane non gardée,False,
+ri4900,Cabane de Linza,42.90346,-0.77269,1550,cabane non gardée,False,6
+ri4902,Cabane du Col de la Pierre Saint Martin,42.96856,-0.76762,1800,cabane non gardée,False,1
+ri6166,Refuge du Larry,42.8518,-0.51728,1748,cabane non gardée,False,7
+ri6504,Cabane de Lamary,42.90352,-0.69631,1210,cabane non gardée,False,4
+ri3870,Cabane du Pinet,42.82372,-0.13777,1783,cabane non gardée,False,6
+ri6760,Cabane de Caillaous,42.83419,-0.59975,1885,cabane non gardée,False,5
+ri6138,Cabane de la Hourquette d'Arre,42.9216,-0.329,2400,cabane non gardée,False,2
+ri4086,Cayolar d'Ardane,42.96719,-0.94034,1327,cabane non gardée,False,12
+ri6502,Cabanes de Pédain,42.90802,-0.71913,1590,cabane non gardée,False,6
+ri5799,Cabane d'Arrioutort,42.97503,-0.47192,1500,cabane non gardée,False,15
+ri8090,Cabane des Masseys,42.8588,-0.2229,1850,cabane non gardée,False,2
+ri6117,Cabane de Lucharry,42.9259,-0.5652,1236,cabane non gardée,False,
+ri5062,Cabanes de la Cuarde,42.86487,-0.65234,1820,cabane non gardée,False,4
+ri8771,Abri de village,42.99766,-0.28637,773,cabane non gardée,False,10
+ri6114,Cayolar Ganagerre,42.97829,-0.82536,1310,cabane non gardée,False,8
+ri6118,Cabane de Gaziès,42.9036,-0.4752,1710,cabane non gardée,False,
+ri5298,Cabane de Yèse,42.91847,-0.5282,1725,cabane non gardée,False,3
+ri5858,Cabane de Tousaus,42.74139,-0.0379,1835,cabane non gardée,False,
+ri4248,Cabanes d'Ansabère,42.89797,-0.71662,1557,cabane non gardée,False,12
+ri4799,Abri du barrage d'Astún,42.79958,-0.51959,1635,cabane non gardée,False,
+ri6669,Cabane d'Ardinet,42.95957,-0.69489,1570,cabane non gardée,False,4
+ri4247,Cabane de Lacure,42.95251,-0.69111,1654,cabane non gardée,False,2
+ri4801,Cabane du Caillou de Soques,42.83555,-0.38312,1415,cabane non gardée,False,6
+ri6671,Cabane du Cap de la Baitch,42.95897,-0.70507,1689,cabane non gardée,False,8
+ri9511,Cabane Laga de Baigt,42.96282,-0.40008,1361,cabane non gardée,False,6
+ri6110,Toue de Cétira,42.87282,-0.22777,1590,cabane non gardée,False,
+ri9824,Cabane de Aas de Bielle,42.86814,-0.47277,1661,cabane non gardée,False,1
+ri3918,Cabane du mont Turon,42.95813,-0.12243,1550,cabane non gardée,False,6
+ri6503,Abri du Pla d'Escoueste,42.90442,-0.7095,1365,cabane non gardée,False,

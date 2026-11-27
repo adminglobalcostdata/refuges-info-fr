@@ -1,0 +1,44 @@
+{
+ "columns": [
+  {
+   "name": "id",
+   "type": "string",
+   "description": "Refuges.info identifier prefixed ri."
+  },
+  {
+   "name": "name",
+   "type": "string",
+   "description": "Name as tagged in OpenStreetMap."
+  },
+  {
+   "name": "lat",
+   "type": "number",
+   "description": "Latitude, decimal degrees."
+  },
+  {
+   "name": "lon",
+   "type": "number",
+   "description": "Longitude, decimal degrees."
+  },
+  {
+   "name": "elevation_m",
+   "type": "number",
+   "description": "Elevation in metres as tagged in OSM, null if untagged."
+  },
+  {
+   "name": "refuge_type",
+   "type": "string",
+   "description": "Refuges.info type (cabane non gardee, refuge garde, gite d etape...)."
+  },
+  {
+   "name": "gardien",
+   "type": "boolean",
+   "description": "True when the place is staffed (gardien), as classified by Refuges.info."
+  },
+  {
+   "name": "capacity",
+   "type": "number",
+   "description": "Places, null if not given."
+  }
+ ]
+}

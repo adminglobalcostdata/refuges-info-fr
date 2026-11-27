@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "Refuges.info: 3,400 Mountain Huts in France (CC BY-SA)"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 3,483 mountain refuges, huts and shelters of France from Refuges.info: coordinates, elevation, type, staffed or not, capacity. Embedded data, no scraping, pay per record. Share-alike licence."
+url: "https://apify.com/phonic_lily/refuges-info-fr"
+repository-code: "https://github.com/adminglobalcostdata/refuges-info-fr"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - refuges
