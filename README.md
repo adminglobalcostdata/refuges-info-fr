@@ -70,3 +70,11 @@ Rankings of French mountain peaks, passes, climbing and via ferrata routes are b
 
 ## Feedback
 Found an error or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+
+Same theme:
+- [Peaks, Passes & Viewpoints: DE AT CH FR (OSM+IGN)](https://github.com/adminglobalcostdata/alps-peaks-and-passes)
+- [Alpine Huts & Refuges: DE AT CH FR (OSM)](https://github.com/adminglobalcostdata/alps-huts-and-refuges)
